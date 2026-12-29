@@ -123,6 +123,7 @@ claude mcp add --transport http onepersoncompany https://onepersoncompany.com/ap
 - [Weekly Review Template](https://github.com/xq002011-cpu/awesome-one-person-company/blob/main/templates/weekly-review.md) - 30-minute weekly metrics and bottleneck review.
 - [Content Calendar Template](https://github.com/xq002011-cpu/awesome-one-person-company/blob/main/templates/content-calendar.md) - Lightweight publishing cadence tracker.
 - [Proposal & Invoice Generator](https://onepersoncompany.com/proposal-invoice-generator?utm_source=github) - Free browser-based client quote and invoice builder.
+- [Bid/No-Bid Decision Checklist](https://github.com/1297ABY5/bid-no-bid-decision-checklist) - Markdown checklist for deciding whether a tender or RFP is worth bidding on, with 5 knockout checks, 12 weighted criteria and GO, CONDITIONAL or NO-GO thresholds.
 
 ## Case Studies & Income Reports
 
